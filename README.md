@@ -1,55 +1,70 @@
-- 👋 Hi, I’m Zain
-- 👀 I’m interested in Cyber Security
-- 🌱 I’m currently learning Python scripting 
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I enjoy video games
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Zain — cybersecurity, automation and Linux" width="100%">
+</p>
 
-# Certifications
+<p align="center">
+  <a href="#selected-work">Selected work</a> &nbsp; · &nbsp;
+  <a href="#toolbox">Toolbox</a> &nbsp; · &nbsp;
+  <a href="#certifications">Certifications</a> &nbsp; · &nbsp;
+  <a href="#about">About</a>
+</p>
 
-## Highlighted certifications
+I’m Zain. I’m interested in cybersecurity and enjoy turning everyday tasks into
+practical Python tools. My projects explore Discord automation, Linux systems,
+private networking and media infrastructure.
 
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-D7263D?style=flat-square)](#cybersecurity)
-[![CompTIA CySA+](https://img.shields.io/badge/CompTIA-CySA%2B-D7263D?style=flat-square)](#cybersecurity)
-[![CompTIA PenTest+](https://img.shields.io/badge/CompTIA-PenTest%2B-D7263D?style=flat-square)](#cybersecurity)
-[![CompTIA Network+](https://img.shields.io/badge/CompTIA-Network%2B-D7263D?style=flat-square)](#it--networking)
+<img src="assets/gold-divider.svg" alt="" width="100%" height="16">
 
-Certificate pages include an overview, knowledge areas, practical applications
-and supporting references.
+## Selected work
 
-## Cybersecurity
-
-| Credential | Certificate |
+| Project | What it does |
 | --- | --- |
-| CompTIA Security+ | |
-| CompTIA CySA+ | |
-| CompTIA PenTest+ | |
-| [TryHackMe SOC Level 1](https://github.com/5A-4D/THM-SOC-1) | Certificate available |
-| [Google Cybersecurity Professional Certificate](https://github.com/5A-4D/Google-Cybersecurity-Professional-Certification) | Certificate available |
-| [Qualys Vulnerability Management – Foundation](https://github.com/5A-4D/Qualys-Vulnerability-Management-Certification) | Certificate available |
+| [Jarvis Discord Assistant](https://github.com/5A-4D/jarvis-discord-bot) | A Python assistant with persistent conversations, voice transcription, reminders and operational tools. |
+| [TV Live Dashboard](https://github.com/5A-4D/tv-live-dashboard) | A custom Android TV launcher with live widgets, themes and reversible cleanup. |
+| [Media Server Homelab](https://github.com/5A-4D/media-server-homelab) | Jellyfin infrastructure with private access, GPU configuration and storage controls. |
+| [Media Intake & Security Toolkit](https://github.com/5A-4D/media-intake-security-toolkit) | Read-only file inspection, piece-hash verification and scan-coverage checks. |
+| [Raspberry Pi Management](https://github.com/5A-4D/raspberry-pi-tailscale-management) | Explicit remote identity checks, strict SSH and Tailscale-only access controls. |
 
-## IT & Networking
+## Toolbox
 
-| Credential | Certificate |
-| --- | --- |
-| CompTIA A+ | |
-| CompTIA Network+ | |
-| [LPI Linux Essentials](https://github.com/5A-4D/LPI-Linux-Essentials-Certification) | Certificate available |
+| Code | Systems | Operations |
+| --- | --- | --- |
+| Python · Java · HTML · CSS · JavaScript | Linux · Docker · Android | Git · OpenSSH · Tailscale |
 
-## Governance & Risk
+I’m continuing to develop my scripting skills through hands-on projects, with an
+emphasis on clear documentation, sensible access boundaries and repeatable checks.
 
-| Credential | Certificate |
-| --- | --- |
-| ITIL 4 Foundation | |
-| FEMA National Incident Management System (NIMS) | |
+<img src="assets/gold-divider.svg" alt="" width="100%" height="16">
 
-Existing FEMA certificate: [IS-100.c — Introduction to the Incident Command System, ICS-100](https://github.com/5A-4D/FEMA-IS-100-Certification).
+## Certifications
 
-## Data & Programming
+### Cybersecurity
 
-| Credential | Certificate |
-| --- | --- |
-| CompTIA Data+ | |
-| [Scaler Python: Mastering the Essentials](https://github.com/5A-4D/Scaler-Python-Certification) | Certificate available |
+**CompTIA:** Security+ · CySA+ · PenTest+
+
+[TryHackMe SOC Level 1](https://github.com/5A-4D/THM-SOC-1) ·
+[Google Cybersecurity Professional Certificate](https://github.com/5A-4D/Google-Cybersecurity-Professional-Certification) ·
+[Qualys Vulnerability Management – Foundation](https://github.com/5A-4D/Qualys-Vulnerability-Management-Certification)
+
+### IT & Networking
+
+CompTIA A+ · CompTIA Network+ ·
+[LPI Linux Essentials](https://github.com/5A-4D/LPI-Linux-Essentials-Certification)
+
+### Governance & Risk
+
+ITIL 4 Foundation · FEMA National Incident Management System (NIMS)
+
+Documented FEMA course:
+[IS-100.c — Introduction to the Incident Command System, ICS-100](https://github.com/5A-4D/FEMA-IS-100-Certification).
+
+### Data & Programming
+
+CompTIA Data+ ·
+[Scaler Python: Mastering the Essentials](https://github.com/5A-4D/Scaler-Python-Certification)
+
+<details>
+<summary>Additional CompTIA credentials</summary>
 
 ### 🧠 CompTIA Stackable Certifications
 - CIOS (IT Operations Specialist)  
@@ -57,3 +72,14 @@ Existing FEMA certificate: [IS-100.c — Introduction to the Incident Command Sy
 - CNVP (Network Vulnerability Professional)  
 - CNSP (Network Security Professional)  
 - CSAP (Security Analytics Professional)
+
+</details>
+
+<img src="assets/gold-divider.svg" alt="" width="100%" height="16">
+
+## About
+
+I’m learning by building, troubleshooting and documenting the results.
+Outside of tech, I enjoy video games.
+
+**Pronouns:** he/him
